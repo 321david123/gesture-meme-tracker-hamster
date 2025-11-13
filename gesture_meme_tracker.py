@@ -15,11 +15,11 @@ mp_drawing = mp.solutions.drawing_utils
 
 # Dictionary mapping gestures to meme image/video filenames
 GESTURE_MEMES = {
-    "jijija": "JIJIJA.mp4",      # Laughing emotionally
-    "mimimi": "MIMIMI.mp4",      # Hands close to face cheeks
-    "sixseven": "SIXSEVEN.mp4",  # Hands moving up/down like balance
-    "cerrao": "CERRAO.mp4",      # One finger on jaw
-    "none": "ok_sign.jpg"  # Default/neutral gesture
+    "jijija": "love-you-hamster.gif",           # Laughing emotionally - cute hamster
+    "mimimi": "hamster-meme-hamster-tongue.gif", # Hands close to face cheeks - sassy hamster
+    "sixseven": "stronk.gif",                    # Hands moving up/down like balance - strong hamster
+    "cerrao": "bad.gif",                         # One finger on jaw - disapproving hamster
+    "none": "ok.gif"                             # Default/neutral gesture - ok hamster
 }
 
 
@@ -261,15 +261,15 @@ def main():
     Main function to run the Gesture Meme Tracker application.
     """
     print("=" * 60)
-    print("Gesture Meme Tracker - Clash Royale Edition")
+    print("Gesture Meme Tracker - Hamster Edition 🐹")
     print("Press 'q' to quit")
     print("=" * 60)
     print("\nCustom Gestures:")
-    print("😂 JIJIJA - Just laugh (mouth open)")
-    print("🤐 MIMIMI - Both hands closed (fists)")
-    print("⚖️  SIXSEVEN - Balance pose (hands extended wide)")
-    print("🤫 CERRAO - One finger up (index finger)")
-    print("👌 Default - Neutral state (no gesture)")
+    print("😂 JIJIJA - Just laugh (mouth open) -> Love you hamster!")
+    print("🤐 MIMIMI - Both hands closed (fists) -> Sassy hamster!")
+    print("⚖️  SIXSEVEN - Balance pose (hands extended wide) -> STRONK hamster!")
+    print("🤫 CERRAO - One finger up (index finger) -> Bad hamster!")
+    print("👌 Default - Neutral state (no gesture) -> OK hamster!")
     print("\nMake sure your hand(s) are visible to the camera!")
     print("=" * 60)
     
